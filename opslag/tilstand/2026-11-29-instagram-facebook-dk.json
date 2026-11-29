@@ -11,7 +11,7 @@
   "media_id": "18657267553043230",
   "fejl": null,
   "kommentar": {
-   "status": "forsoegt",
+   "status": "fejl",
    "forsoeg": 3,
    "fejl": "POST /v26.0/18657267553043230/comments: HTTP 400 kode 10: (#10) Application does not have permission for this action"
   }
