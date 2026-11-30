@@ -4,8 +4,9 @@
  "koersel": "b0bf137ca7",
  "overtaget": "2026-11-30T18:30:02+00:00",
  "instagram": {
-  "status": "afventer",
-  "forsoeg": 0
+  "status": "container",
+  "forsoeg": 0,
+  "container": "18114223016184950"
  },
  "facebook": {
   "status": "afventer",
