@@ -4,10 +4,12 @@
  "koersel": "e97cc56e70",
  "overtaget": "2026-12-01T18:30:02+00:00",
  "instagram": {
-  "status": "forsoegt",
+  "status": "udgivet",
   "forsoeg": 0,
   "container": "18114309059184950",
-  "forsoeg_tid": "2026-12-01T18:30:15+00:00"
+  "forsoeg_tid": "2026-12-01T18:30:15+00:00",
+  "media_id": "18107222273033970",
+  "fejl": null
  },
  "facebook": {
   "status": "afventer",
