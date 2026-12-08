@@ -17,8 +17,10 @@
   }
  },
  "facebook": {
-  "status": "forsoegt",
+  "status": "udgivet",
   "forsoeg": 0,
-  "forsoeg_tid": "2026-12-08T18:30:35+00:00"
+  "forsoeg_tid": "2026-12-08T18:30:35+00:00",
+  "post_id": "112809440436915_1189997806935147",
+  "fejl": null
  }
 }
