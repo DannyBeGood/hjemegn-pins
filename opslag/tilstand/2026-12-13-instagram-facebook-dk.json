@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-13-instagram-facebook-dk",
+ "status": "i_gang",
+ "koersel": "59d59a00cc",
+ "overtaget": "2026-12-13T18:30:02+00:00",
+ "instagram": {
+  "status": "afventer",
+  "forsoeg": 0
+ },
+ "facebook": {
+  "status": "afventer",
+  "forsoeg": 0
+ }
+}
