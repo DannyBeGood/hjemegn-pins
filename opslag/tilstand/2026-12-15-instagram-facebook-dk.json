@@ -9,7 +9,11 @@
   "container": "18115432250184950",
   "forsoeg_tid": "2026-12-15T18:30:21+00:00",
   "media_id": "18139721341662276",
-  "fejl": null
+  "fejl": null,
+  "kommentar": {
+   "status": "forsoegt",
+   "forsoeg": 1
+  }
  },
  "facebook": {
   "status": "afventer",
