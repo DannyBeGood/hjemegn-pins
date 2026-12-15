@@ -4,9 +4,10 @@
  "koersel": "196d583faf",
  "overtaget": "2026-12-15T18:30:03+00:00",
  "instagram": {
-  "status": "container",
+  "status": "forsoegt",
   "forsoeg": 0,
-  "container": "18115432250184950"
+  "container": "18115432250184950",
+  "forsoeg_tid": "2026-12-15T18:30:21+00:00"
  },
  "facebook": {
   "status": "afventer",
