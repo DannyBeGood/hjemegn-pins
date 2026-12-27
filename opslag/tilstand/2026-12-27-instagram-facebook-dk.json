@@ -21,6 +21,10 @@
   "forsoeg": 0,
   "forsoeg_tid": "2026-12-27T18:30:31+00:00",
   "post_id": "112809440436915_1209912984943629",
-  "fejl": null
+  "fejl": null,
+  "kommentar": {
+   "status": "forsoegt",
+   "forsoeg": 1
+  }
  }
 }
